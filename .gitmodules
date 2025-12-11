@@ -1,0 +1,3 @@
+[submodule "src/Roland-Structured-Storage"]
+	path = src/Roland-Structured-Storage
+	url = https://github.com/DrKnackeratorStrikesAgain/Roland-Structured-Storage

@@ -8,6 +8,8 @@ This CLI wraps the [Roland-Structured-Storage](./src/Roland-Structured-Storage/R
 - Test round-trip read/write operations
 - Validate file integrity with binary comparison
 
+Support/questions at Discord https://discord.gg/nBhyWfQzBE
+
 ## Installation
 
 ```bash
